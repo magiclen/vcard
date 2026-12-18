@@ -54,6 +54,12 @@ impl Display for Pref {
     }
 }
 
+impl Into<u8> for Pref {
+    fn into(self) -> u8 {
+        self.0
+    }
+}
+
 /// The value of the PID parameter, e.g. `1` or `3.1`.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub struct Pid {
